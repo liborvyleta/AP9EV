@@ -1,0 +1,13 @@
+function,strategy_a,strategy_b,median_a,median_b,p_value,lower_median,p_holm
+Sphere,All-To-Best,All-To-Random,8.31135e-29,9.9331e-15,3.01986e-11,All-To-Best,3.62383e-10
+Sphere,All-To-Best,All-To-All,8.31135e-29,5.8745e-12,3.01986e-11,All-To-Best,3.62383e-10
+Sphere,All-To-Random,All-To-All,9.9331e-15,5.8745e-12,7.38908e-11,All-To-Random,7.38908e-10
+Rosenbrock,All-To-Best,All-To-Random,1.56256,1.73165,0.529782,All-To-Best,0.925487
+Rosenbrock,All-To-Best,All-To-All,1.56256,1.06188,0.277189,All-To-All,0.925487
+Rosenbrock,All-To-Random,All-To-All,1.73165,1.06188,0.0467558,All-To-All,0.294783
+Rastrigin,All-To-Best,All-To-Random,0.994959,7.55165e-11,0.231372,All-To-Random,0.925487
+Rastrigin,All-To-Best,All-To-All,0.994959,5.86826e-09,0.0368479,All-To-All,0.294783
+Rastrigin,All-To-Random,All-To-All,7.55165e-11,5.86826e-09,0.0377794,All-To-Random,0.294783
+Schwefel,All-To-Best,All-To-Random,0,4.09273e-12,0.412209,All-To-Best,0.925487
+Schwefel,All-To-Best,All-To-All,0,1.4827e-08,0.128783,All-To-Best,0.643914
+Schwefel,All-To-Random,All-To-All,4.09273e-12,1.4827e-08,2.85468e-09,All-To-Random,2.56921e-08
