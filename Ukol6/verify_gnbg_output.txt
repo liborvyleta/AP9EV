@@ -1,0 +1,4 @@
+f11: 2052 bodů, max relativní odchylka 4.18e-16, f(optimum_position) = -118.0753575736 (optimum_value = -118.0753575736), min f na náhodných bodech - optimum = 0.000e+00
+f13: 2052 bodů, max relativní odchylka 4.55e-16, f(optimum_position) = -216.7276963542 (optimum_value = -216.7276963542), min f na náhodných bodech - optimum = 0.000e+00
+f16: 2056 bodů, max relativní odchylka 4.45e-16, f(optimum_position) = -5000.0000000000 (optimum_value = -5000.0000000000), min f na náhodných bodech - optimum = 0.000e+00
+OK

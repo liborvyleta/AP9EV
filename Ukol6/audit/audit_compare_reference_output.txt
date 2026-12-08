@@ -1,0 +1,16 @@
+Běhy: 930; shodné (chyba rel. 1e-6, FES, FES do prahu): 899; odlišné: 31
+Odlišné běhy podle algoritmu:
+  f11 PSO-1              13/31
+  f11 PSO-2               1/31
+  f11 PSO-3               9/31
+  f13 PSO-3               3/31
+  f16 PSO-1               5/31
+Nejdřívější rozdíl v průběhu (1000 kontrolních bodů, index): min 44 medián 543 (-1 = v průběhu bez rozdílu)
+Prahy dosažené: shodně u všech dvojic: True
+Dvojic (funkce, algoritmus) bez jediného odlišného běhu: 25 z 30
+Změna pořadí podle průměru (funkce, algoritmus, vektorizovaná, originál): []
+  f11 PSO-1              rel. rozdíl: průměr 1.2%, medián 18.8%, std 0.2%
+  f11 PSO-2              rel. rozdíl: průměr 0.0%, medián 0.0%, std 0.0%
+  f11 PSO-3              rel. rozdíl: průměr 0.4%, medián 1.2%, std 0.0%
+  f13 PSO-3              rel. rozdíl: průměr 0.1%, medián 0.0%, std 0.4%
+  f16 PSO-1              rel. rozdíl: průměr 0.0%, medián 0.0%, std 0.0%

@@ -1,0 +1,29 @@
+OK  PSO-1 sphere                       naše 2.702069917079751e-20  původní 2.702069917079751e-20
+OK  PSO-2 sphere                       naše 6.447980850624728e-26  původní 6.447980850624728e-26
+OK  PSO-3 sphere                       naše 9.040106749844789e-19  původní 9.040106749844789e-19
+OK  PSO-1 rastrigin                    naše 1.285138033179976e+00  původní 1.285138033179976e+00
+OK  PSO-2 rastrigin                    naše 5.969754342559753e+00  původní 5.969754342559753e+00
+OK  PSO-3 rastrigin                    naše 3.042340759744704e+00  původní 3.042340759744704e+00
+OK  PSO-1 rosenbrock                   naše 5.158407808881925e+00  původní 5.158407808881925e+00
+OK  PSO-2 rosenbrock                   naše 1.631323827524472e+00  původní 1.631323827524472e+00
+OK  PSO-3 rosenbrock                   naše 4.469546736649952e+00  původní 4.469546736649952e+00
+OK  DE/rand/1/bin sphere               naše 3.918695231533965e-08  původní 3.918695231533965e-08
+OK  DE/best/1/bin sphere               naše 8.210770292504585e-34  původní 8.210770292504585e-34
+OK  jDE sphere                         naše 1.643584003548931e-09  původní 1.643584003548931e-09
+OK  DE/rand/1/bin rastrigin            naše 2.100295934790662e+01  původní 2.100295934790662e+01
+OK  DE/best/1/bin rastrigin            naše 4.974795316966663e+00  původní 4.974795316966663e+00
+OK  jDE rastrigin                      naše 4.003486096606309e+00  původní 4.003486096606309e+00
+OK  DE/rand/1/bin rosenbrock           naše 6.983810909456350e+00  původní 6.983810909456350e+00
+OK  DE/best/1/bin rosenbrock           naše 7.917130232275618e+00  původní 7.917130232275618e+00
+OK  jDE rosenbrock                     naše 5.130719672109474e+00  původní 5.130719672109474e+00
+OK  SOMA All-To-Best sphere            naše 1.633011319725005e-09  původní 1.633011319725005e-09
+OK  SOMA All-To-Random sphere          naše 1.459885406551850e-04  původní 1.459885406551850e-04
+OK  SOMA All-To-All sphere             naše 7.759637812638237e-03  původní 7.759637812638237e-03
+OK  SOMA All-To-Best rastrigin         naše 9.949621988586017e-01  původní 9.949621988586017e-01
+OK  SOMA All-To-Random rastrigin       naše 1.839151760714230e-02  původní 1.839151760714230e-02
+OK  SOMA All-To-All rastrigin          naše 3.573623858470683e-01  původní 3.573623858470683e-01
+OK  SOMA All-To-Best rosenbrock        naše 8.611076537842925e+00  původní 8.611076537842925e+00
+OK  SOMA All-To-Random rosenbrock      naše 2.197257304224827e+01  původní 2.197257304224827e+01
+OK  SOMA All-To-All rosenbrock         naše 4.782720875211134e+01  původní 4.782720875211134e+01
+PSO/DE/SOMA identické s původními úkoly: True
+GA Sphere D=10, 10 000 FES: Ukol2 medián 5.602e-04 (rozsah 2.8e-04–2.1e-03); naše medián 4.765e-04 (rozsah 1.6e-05–1.1e-03)
